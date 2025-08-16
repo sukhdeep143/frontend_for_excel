@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 interface post{
-  _id: String;
-  title: String;
-  para: String;
-  __v: Number;
+  _id: string;
+  title: string;
+  para: string;
+  __v: number;
 }
 
 export default function Post() {
