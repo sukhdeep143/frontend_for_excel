@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 interface post{
   _id: string;
   title: string;
